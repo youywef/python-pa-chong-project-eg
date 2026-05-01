@@ -1,0 +1,9 @@
+import requests
+url="https://www.analysys.cn/api/user/getUserInfo"
+headers={
+    "cookie":"ARK_STARTUP=eyJTVEFSVFVQIjp0cnVlLCJTVEFSVFVQVElNRSI6IjIwMjUtMDgtMTUgMTM6NTY6NTEuMzU4In0%3D; ARK_ID=JSaa2ebc4d60116e105d2a58bfd1be7deaaa2e; 53gid2=13888933651000; 53gid0=13888933651000; 53gid1=13888933651000; 53revisit=1755237412887; 53kf_72502471_from_host=www.analysys.cn; 53kf_72502471_keyword=https%3A%2F%2Fwww.baidu.com%2Flink%3Furl%3DgSbMX0OKBWOqiBjWwF_75bt03Rc5V3JbaRQ-14vYPBsM36itLsfKeLug0IopWnY5%26wd%3D%26eqid%3Da5b5633f0058529b00000006689ecc10; uuid_53kf_72502471=7bb21eb355d9cf15e5d0278c1a941cb7; 53kf_72502471_land_page=https%253A%252F%252Fwww.analysys.cn%252F; kf_72502471_land_page_ok=1; SESSION=YjlhNDE0MjUtZTQ3NS00NTdmLTg3NmEtZDI2MDJiNTNlZTY4; 53uvid=1; onliner_zdfq72502471=0; Hm_lvt_d981851bd0d388f5b0fa75295b96745d=1755237417; HMACCOUNT=26E66C69672BA37D; visitor_type=old; Hm_lpvt_d981851bd0d388f5b0fa75295b96745d=1755237554; analysys-portal-token=06b10a9b-0ee6-4bf4-b21d-6797719fce40; FZ_STROAGE.analysys.cn=eyJTRUVTSU9OSUQiOiJmZTA5ODljZmQwMGRiZGM3IiwiU0VFU0lPTkRBVEUiOjE3NTUyMzc1OTQxMDcsIkFOU0FQUElEIjoiZmFiZTc5NGE3NDU1NDQzNSIsIkFOUyRERUJVRyI6MCwiQU5TVVBMT0FEVVJMIjoiaHR0cHM6Ly91YXQuYW5hbHlzeXMuY246NDA4OS8iLCJGUklTVERBWSI6IjIwMjUwODE1IiwiRlJJU1RJTUUiOmZhbHNlLCJBUktfSUQiOiJKU2FhMmViYzRkNjAxMTZlMTA1ZDJhNThiZmQxYmU3ZGVhYWEyZSIsIkFSS0ZSSVNUUFJPRklMRSI6IjIwMjUtMDgtMTUgMTM6NTY6NTEuMzYxIiwiQU5TU0VSVkVSVElNRSI6MH0%3D",
+    "user-agent":"Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Mobile Safari/537.36",
+    "referer":"ttps://www.analysys.cn/"
+}
+resp=requests.get(url,headers=headers)
+print(resp.text)
